@@ -6,6 +6,9 @@ Mon objectif en lisant ce livre, c'est d'apprendre plus en profondeur les concep
 
 Le code sera en anglais, mais ce docment en français.
 
+__source__
+- https://github.com/kawasima/dmmf-ts (trouvé ensuite, pratique pour inspi)
+
 ## Partie I: Comprendre le domaine
 
 ### 1. Introduction au DDD
@@ -204,6 +207,7 @@ __Notes__
   * L'ordre de formation d'une phrase en anglais (Validated order vs Commande validée)
 	* Mot de liasons (de), Accent (à) (ex: PrixDeLaLigne => LinePrice)
   * Pour les events, en agnlais toujours en "-ED", 
+	* OrderTakingCommand => CommandDePriseDeCommande , order vs command
 
 
 
@@ -257,12 +261,17 @@ Aggregates:
 - Il est en charge de la consistence et de respecter les invariants
 - Unité de persistence
 
-Cf code
-- ajout de result, branded (ts spécifique)
+
 
 ### 6. Intégrité et Consistance dans le domaine
+
+branded types, options, results, private avec validation
+
 ### 7. Modéliser les "Workflows comme des pipelines"
 
+state machine, dependency injection, tagged union ?
+
+todo: faire l'imple (page 220 ???)
 ## Partie III: Implémenter le domaine
 
 ### 8. Comprendre les fonctions
