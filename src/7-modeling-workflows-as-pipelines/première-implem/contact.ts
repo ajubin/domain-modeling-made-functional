@@ -1,6 +1,6 @@
-import type { Branded } from "../utils/brand"
-import type { Option } from "../utils/option";
-import type { Result } from "../utils/result";
+import type { Branded } from "../../utils/brand"
+import type { Option } from "../../utils/option";
+import type { Result } from "../../utils/result";
 
 type Nom = Branded<string, 'Nom'>;
 

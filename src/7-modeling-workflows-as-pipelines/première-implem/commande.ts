@@ -1,6 +1,6 @@
 
-import type { NonEmpty } from "../utils/list";
-import type { Result } from "../utils/result";
+import type { NonEmpty } from "../../utils/list";
+import type { Result } from "../../utils/result";
 import type { IdClient } from "./client";
 import type { AdresseNonValidée, AdresseValidée, ContactNonValidé } from "./contact";
 import type { MontantAFacturer, Prix } from "./prix";

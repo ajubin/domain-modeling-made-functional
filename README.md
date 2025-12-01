@@ -277,7 +277,10 @@ est-ce qu'on veut afficher les deps dans les signuatres de la fonction ?
 - Les API "publiques", on cache (par exemple le workflow principale)
 - Les fonctions internes, on est explciite
 
-todo: faire l'imple (page 220 ???)
+__Note__
+- on est allé dans l'extreme de l'overkill en créant pleins de types, on peut être plus light, tout dépend du besoin de clarté et de doc
+- j'ai pas compris à quoi servait Command dans leur exemple
+- j'ai pas fait la découpe suggéré,
 ## Partie III: Implémenter le domaine
 
 ### 8. Comprendre les fonctions
