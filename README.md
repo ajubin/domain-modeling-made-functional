@@ -269,7 +269,13 @@ branded types, options, results, private avec validation
 
 ### 7. Modéliser les "Workflows comme des pipelines"
 
-state machine, dependency injection, tagged union ?
+state machine, dependency injection, tagged union ?.
+
+Modéliser une commande et les sous commandes, avec `fn substep: deps => input => output`
+
+est-ce qu'on veut afficher les deps dans les signuatres de la fonction ?
+- Les API "publiques", on cache (par exemple le workflow principale)
+- Les fonctions internes, on est explciite
 
 todo: faire l'imple (page 220 ???)
 ## Partie III: Implémenter le domaine

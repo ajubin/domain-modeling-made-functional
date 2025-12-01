@@ -3,25 +3,24 @@ import type { NonEmpty } from "../utils/list";
 import type { Result } from "../utils/result";
 import type { IdClient } from "./client";
 import type { AdresseNonValidée, AdresseValidée, ContactNonValidé } from "./contact";
+import type { MontantAFacturer, Prix } from "./prix";
 import type { CodeProduit } from "./produit";
 import type { Quantité } from "./quantité";
 
 
-type IdCommande = undefined
-type IdLigneDeCommande = undefined
+export type IdCommande = undefined
+export type IdLigneDeCommande = undefined
 
 
-type Prix = undefined
-type MontantAFacturer = undefined
 
-type LignesDeCommandeValidée = {
+export type LignesDeCommandeValidée = {
 	id: IdLigneDeCommande,
 	idCommande: IdCommande,
 	codeProduit: CodeProduit,
 	quantité: Quantité,
 }
 
-type LignesDeCommandeChiffrée = {
+export type LignesDeCommandeChiffrée = {
 	id: IdLigneDeCommande,
 	idCommande: IdCommande,
 	codeProduit: CodeProduit,
@@ -59,10 +58,12 @@ export type CommandeChiffrée = {
 	montantAFacturer: MontantAFacturer
 }
 
+export type ErreurDeChiffrage = string
+
 // Probablement une union discrimante
 export type Commande = CommandeNonValidée | CommandeValidée | CommandeChiffrée
 
-type ErreurDeValidation = {
+export type ErreurDeValidation = {
 	champ: string;
 	description: string
 }
